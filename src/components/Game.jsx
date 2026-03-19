@@ -128,7 +128,7 @@ function Game() {
       <section className="container">
         <h2>Monster HP</h2>
         <div className="healthbar">
-          <div className="healthbar__value" style={{ width: monsterHealth + "%" }} />
+          <div className="healthbar__value" style={{ width: monsterHealth + "%", backgroundColor: monsterHealth <= 20 ? "red" : undefined }} />
         </div>
       </section>
 
@@ -136,7 +136,7 @@ function Game() {
       <section className="container">
         <h2>Your HP</h2>
         <div className="healthbar">
-          <div className="healthbar__value" style={{ width: playerHealth + "%" }} />
+          <div className="healthbar__value" style={{ width: playerHealth + "%", backgroundColor: playerHealth <= 20 ? "red" : undefined }} />
         </div>
       </section>
 
